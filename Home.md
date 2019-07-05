@@ -1,1 +1,1 @@
-Welcome to the arduino_nrg wiki!
+For the complete wiki see: https://github.com/panStamp/panstamp/wiki
