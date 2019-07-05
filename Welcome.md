@@ -1,0 +1,1 @@
+For the complete wiki see: https://github.com/panStamp/panstamp/wiki
